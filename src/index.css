@@ -1,0 +1,11 @@
+@import "tailwindcss";
+/* Esto asegura que el fondo sea oscuro por defecto */
+:root {
+  background-color: #0d1117;
+  color: white;
+}
+
+body {
+  margin: 0;
+  background-color: #0d1117;
+}

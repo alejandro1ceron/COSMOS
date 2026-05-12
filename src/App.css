@@ -1,0 +1,35 @@
+/* src/App.css */
+
+/* Fondo oscuro para toda la aplicación */
+#root,
+body {
+  background-color: #0d1117; /* Un negro azulado muy espacial */
+  color: #e6edf3; /* Gris muy claro/blanco para que se lea bien */
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  font-family: sans-serif;
+}
+
+/* Estilo para los títulos */
+h1 {
+  color: #58a6ff; /* Azul brillante para los títulos */
+}
+
+/* Estilo para el botón de entrar */
+button {
+  background-color: #238636;
+  color: white;
+  border: 1px solid rgba(240, 246, 252, 0.1);
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #2ea043;
+}
